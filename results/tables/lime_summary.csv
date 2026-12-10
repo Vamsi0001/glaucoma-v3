@@ -1,0 +1,4 @@
+target,model,lime_disc_share,lime_r2,n
+ACRIMA,custom_cnn,0.23,0.39,12
+DRISHTI,deit_small,0.411,0.562,11
+LAG,swin_tiny,0.325,0.687,12

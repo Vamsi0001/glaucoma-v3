@@ -1,0 +1,324 @@
+{
+ "best": {
+  "ACRIMA": {
+   "model": "custom_cnn",
+   "auc": 0.765,
+   "accuracy": 0.699,
+   "sensitivity": 0.674,
+   "specificity": 0.731,
+   "tn": 226,
+   "fp": 83,
+   "fn": 129,
+   "tp": 267
+  },
+  "DRISHTI": {
+   "model": "deit_small",
+   "auc": 0.901,
+   "accuracy": 0.752,
+   "sensitivity": 0.986,
+   "specificity": 0.226,
+   "tn": 7,
+   "fp": 24,
+   "fn": 1,
+   "tp": 69
+  },
+  "LAG": {
+   "model": "swin_tiny",
+   "auc": 0.875,
+   "accuracy": 0.763,
+   "sensitivity": 0.385,
+   "specificity": 0.969,
+   "tn": 3047,
+   "fp": 96,
+   "fn": 1053,
+   "tp": 658
+  }
+ },
+ "gradcam": {
+  "ACRIMA": {
+   "disc_share": 0.233,
+   "drop_heat": -0.141,
+   "drop_random": 0.034
+  },
+  "DRISHTI": {
+   "disc_share": 0.209,
+   "drop_heat": -0.008,
+   "drop_random": 0.16
+  },
+  "LAG": {
+   "disc_share": 0.401,
+   "drop_heat": 0.094,
+   "drop_random": -0.346
+  }
+ },
+ "lime": {
+  "ACRIMA": {
+   "disc_share": 0.23,
+   "r2": 0.39,
+   "n": 12
+  },
+  "DRISHTI": {
+   "disc_share": 0.411,
+   "r2": 0.562,
+   "n": 11
+  },
+  "LAG": {
+   "disc_share": 0.325,
+   "r2": 0.687,
+   "n": 12
+  }
+ },
+ "examples": {
+  "ACRIMA": [
+   {
+    "kind": "TP",
+    "file": "ACRIMA_00_TP",
+    "p": 0.954,
+    "lime_disc_share": 0.126,
+    "lime_r2": 0.507
+   },
+   {
+    "kind": "TP",
+    "file": "ACRIMA_01_TP",
+    "p": 0.952,
+    "lime_disc_share": 0.298,
+    "lime_r2": 0.35
+   },
+   {
+    "kind": "TP",
+    "file": "ACRIMA_02_TP",
+    "p": 0.939,
+    "lime_disc_share": 0.192,
+    "lime_r2": 0.502
+   },
+   {
+    "kind": "TP",
+    "file": "ACRIMA_03_TP",
+    "p": 0.915,
+    "lime_disc_share": 0.345,
+    "lime_r2": 0.423
+   },
+   {
+    "kind": "TN",
+    "file": "ACRIMA_04_TN",
+    "p": 0.17,
+    "lime_disc_share": 0.384,
+    "lime_r2": 0.366
+   },
+   {
+    "kind": "TN",
+    "file": "ACRIMA_05_TN",
+    "p": 0.207,
+    "lime_disc_share": 0.197,
+    "lime_r2": 0.325
+   },
+   {
+    "kind": "TN",
+    "file": "ACRIMA_06_TN",
+    "p": 0.218,
+    "lime_disc_share": 0.126,
+    "lime_r2": 0.299
+   },
+   {
+    "kind": "TN",
+    "file": "ACRIMA_07_TN",
+    "p": 0.219,
+    "lime_disc_share": 0.065,
+    "lime_r2": 0.429
+   },
+   {
+    "kind": "FP",
+    "file": "ACRIMA_08_FP",
+    "p": 0.777,
+    "lime_disc_share": 0.123,
+    "lime_r2": 0.302
+   },
+   {
+    "kind": "FP",
+    "file": "ACRIMA_09_FP",
+    "p": 0.773,
+    "lime_disc_share": 0.255,
+    "lime_r2": 0.407
+   },
+   {
+    "kind": "FN",
+    "file": "ACRIMA_10_FN",
+    "p": 0.159,
+    "lime_disc_share": 0.35,
+    "lime_r2": 0.368
+   },
+   {
+    "kind": "FN",
+    "file": "ACRIMA_11_FN",
+    "p": 0.165,
+    "lime_disc_share": 0.292,
+    "lime_r2": 0.407
+   }
+  ],
+  "DRISHTI": [
+   {
+    "kind": "TP",
+    "file": "DRISHTI_00_TP",
+    "p": 0.993,
+    "lime_disc_share": 0.571,
+    "lime_r2": 0.592
+   },
+   {
+    "kind": "TP",
+    "file": "DRISHTI_01_TP",
+    "p": 0.991,
+    "lime_disc_share": 0.433,
+    "lime_r2": 0.514
+   },
+   {
+    "kind": "TP",
+    "file": "DRISHTI_02_TP",
+    "p": 0.991,
+    "lime_disc_share": 0.523,
+    "lime_r2": 0.535
+   },
+   {
+    "kind": "TP",
+    "file": "DRISHTI_03_TP",
+    "p": 0.991,
+    "lime_disc_share": 0.561,
+    "lime_r2": 0.643
+   },
+   {
+    "kind": "TN",
+    "file": "DRISHTI_04_TN",
+    "p": 0.257,
+    "lime_disc_share": 0.309,
+    "lime_r2": 0.659
+   },
+   {
+    "kind": "TN",
+    "file": "DRISHTI_05_TN",
+    "p": 0.262,
+    "lime_disc_share": 0.139,
+    "lime_r2": 0.643
+   },
+   {
+    "kind": "TN",
+    "file": "DRISHTI_06_TN",
+    "p": 0.299,
+    "lime_disc_share": 0.298,
+    "lime_r2": 0.467
+   },
+   {
+    "kind": "TN",
+    "file": "DRISHTI_07_TN",
+    "p": 0.31,
+    "lime_disc_share": 0.221,
+    "lime_r2": 0.418
+   },
+   {
+    "kind": "FP",
+    "file": "DRISHTI_08_FP",
+    "p": 0.979,
+    "lime_disc_share": 0.58,
+    "lime_r2": 0.54
+   },
+   {
+    "kind": "FP",
+    "file": "DRISHTI_09_FP",
+    "p": 0.977,
+    "lime_disc_share": 0.699,
+    "lime_r2": 0.742
+   },
+   {
+    "kind": "FN",
+    "file": "DRISHTI_10_FN",
+    "p": 0.434,
+    "lime_disc_share": 0.19,
+    "lime_r2": 0.425
+   }
+  ],
+  "LAG": [
+   {
+    "kind": "TP",
+    "file": "LAG_00_TP",
+    "p": 0.996,
+    "lime_disc_share": 0.454,
+    "lime_r2": 0.65
+   },
+   {
+    "kind": "TP",
+    "file": "LAG_01_TP",
+    "p": 0.993,
+    "lime_disc_share": 0.555,
+    "lime_r2": 0.587
+   },
+   {
+    "kind": "TP",
+    "file": "LAG_02_TP",
+    "p": 0.992,
+    "lime_disc_share": 0.63,
+    "lime_r2": 0.588
+   },
+   {
+    "kind": "TP",
+    "file": "LAG_03_TP",
+    "p": 0.992,
+    "lime_disc_share": 0.608,
+    "lime_r2": 0.641
+   },
+   {
+    "kind": "TN",
+    "file": "LAG_04_TN",
+    "p": 0.007,
+    "lime_disc_share": 0.037,
+    "lime_r2": 0.776
+   },
+   {
+    "kind": "TN",
+    "file": "LAG_05_TN",
+    "p": 0.008,
+    "lime_disc_share": 0.194,
+    "lime_r2": 0.764
+   },
+   {
+    "kind": "TN",
+    "file": "LAG_06_TN",
+    "p": 0.008,
+    "lime_disc_share": 0.238,
+    "lime_r2": 0.774
+   },
+   {
+    "kind": "TN",
+    "file": "LAG_07_TN",
+    "p": 0.008,
+    "lime_disc_share": 0.023,
+    "lime_r2": 0.804
+   },
+   {
+    "kind": "FP",
+    "file": "LAG_08_FP",
+    "p": 0.985,
+    "lime_disc_share": 0.592,
+    "lime_r2": 0.531
+   },
+   {
+    "kind": "FP",
+    "file": "LAG_09_FP",
+    "p": 0.982,
+    "lime_disc_share": 0.398,
+    "lime_r2": 0.532
+   },
+   {
+    "kind": "FN",
+    "file": "LAG_10_FN",
+    "p": 0.011,
+    "lime_disc_share": 0.063,
+    "lime_r2": 0.801
+   },
+   {
+    "kind": "FN",
+    "file": "LAG_11_FN",
+    "p": 0.013,
+    "lime_disc_share": 0.114,
+    "lime_r2": 0.796
+   }
+  ]
+ }
+}

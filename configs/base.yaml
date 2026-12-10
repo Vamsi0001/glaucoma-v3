@@ -1,0 +1,15 @@
+# Base settings shared by every experiment. Experiment YAMLs override these.
+project: glaucoma-v3
+seed: 42
+labels: {normal: 0, glaucoma: 1}
+paths:
+  local_raw: C:\Users\kvams\Desktop\sem3\main_project\dataset   # read only
+  kaggle_raw: /kaggle/input/glaucoma-v3-raw                      # private Kaggle dataset
+  kaggle_work: /kaggle/working
+datasets:
+  ACRIMA:  {n: 705,  glaucoma: 396,  normal: 309,  type: disc_crop}
+  DRISHTI: {n: 101,  glaucoma: 70,   normal: 31,   type: full_fundus, disc_masks: true}
+  LAG:     {n: 4854, glaucoma: 1711, normal: 3143, type: full_fundus, attention_maps: true}
+preprocessing: {crop_disc_diameters: 2.0, out_size: 256}
+rules:
+  test_never_used_for: [training, tuning, threshold, model_selection]

@@ -1,0 +1,7 @@
+dataset,split_in_source,glaucoma,normal,total,image_format,image_size,extras
+ACRIMA,none,396,309,705,JPG,varies (disc crops),none
+DRISHTI-GS,Training,32,18,50,PNG,full fundus,disc+cup soft maps; CDR txt
+DRISHTI-GS,Test,38,13,51,PNG,full fundus,disc+cup soft maps; CDR txt
+LAG,train,1226,2658,3884,JPG,500x500,attention map 112x112 for all
+LAG,test,485,485,970,JPG,500x500,attention map for 946 (24 missing; 21 found in lag\test; 3 missing)
+TOTAL,,2177,3483,5660,,,

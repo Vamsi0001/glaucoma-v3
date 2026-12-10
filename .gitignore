@@ -1,0 +1,40 @@
+# Unpublished drafts, slides and third-party papers (kept local)
+Claude outputs/
+main_pro)doc/
+presentation/
+base paper.pdf
+*.docx
+*.pptx
+
+# Raw / derived datasets and model weights (live on Kaggle)
+data/**/*.zip
+data/processed/
+experiments/**/
+!experiments/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npz
+
+# Credentials (never commit)
+kaggle.json
+.env
+*.pem
+
+# Local tool settings
+.claude/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

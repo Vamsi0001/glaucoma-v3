@@ -1,0 +1,1288 @@
+{
+ "shortcut": {
+  "before": [
+   0.906,
+   0.859,
+   0.816,
+   0.846,
+   0.569,
+   0.548
+  ],
+  "after": [
+   0.76,
+   0.857,
+   0.82,
+   0.844,
+   0.68,
+   0.753
+  ]
+ },
+ "selection": [
+  [
+   "deit_small",
+   0.984
+  ],
+  [
+   "swin_tiny",
+   0.983
+  ],
+  [
+   "densenet121",
+   0.981
+  ],
+  [
+   "efficientnet_b0",
+   0.978
+  ],
+  [
+   "resnet50",
+   0.977
+  ],
+  [
+   "custom_cnn",
+   0.941
+  ]
+ ],
+ "best_test": {
+  "ACRIMA": {
+   "auc": 0.689,
+   "auc_ci_low": 0.652,
+   "auc_ci_high": 0.726,
+   "accuracy": 0.603,
+   "sensitivity": 0.907,
+   "specificity": 0.214,
+   "macro_f1": 0.52,
+   "kappa": 0.13,
+   "tn": 66,
+   "fp": 243,
+   "fn": 37,
+   "tp": 359
+  },
+  "DRISHTI": {
+   "auc": 0.867,
+   "auc_ci_low": 0.787,
+   "auc_ci_high": 0.937,
+   "accuracy": 0.762,
+   "sensitivity": 0.971,
+   "specificity": 0.29,
+   "macro_f1": 0.639,
+   "kappa": 0.319,
+   "tn": 9,
+   "fp": 22,
+   "fn": 2,
+   "tp": 68
+  },
+  "LAG": {
+   "auc": 0.855,
+   "auc_ci_low": 0.843,
+   "auc_ci_high": 0.868,
+   "accuracy": 0.77,
+   "sensitivity": 0.427,
+   "specificity": 0.956,
+   "macro_f1": 0.705,
+   "kappa": 0.432,
+   "tn": 3005,
+   "fp": 138,
+   "fn": 980,
+   "tp": 731
+  }
+ },
+ "xai": {
+  "cc": 0.105,
+  "cc_blob": 0.827,
+  "disc": 0.292,
+  "deletion": {
+   "ACRIMA": [
+    0.134,
+    0.171
+   ],
+   "DRISHTI": [
+    -0.006,
+    0.049
+   ],
+   "LAG": [
+    -0.086,
+    -0.227
+   ]
+  }
+ },
+ "within": {
+  "deit_small": {
+   "ACRIMA": {
+    "auc": 0.997,
+    "auc_ci_low": 0.995,
+    "auc_ci_high": 0.999,
+    "accuracy": 0.966,
+    "balanced_accuracy": 0.969,
+    "sensitivity": 0.942,
+    "specificity": 0.997,
+    "precision": 0.997,
+    "npv": 0.931,
+    "f1": 0.969,
+    "macro_f1": 0.966,
+    "mcc": 0.933,
+    "kappa": 0.931
+   },
+   "DRISHTI": {
+    "auc": 0.854,
+    "auc_ci_low": 0.749,
+    "auc_ci_high": 0.949,
+    "accuracy": 0.782,
+    "balanced_accuracy": 0.78,
+    "sensitivity": 0.786,
+    "specificity": 0.774,
+    "precision": 0.887,
+    "npv": 0.615,
+    "f1": 0.833,
+    "macro_f1": 0.76,
+    "mcc": 0.53,
+    "kappa": 0.522
+   },
+   "LAG": {
+    "auc": 0.978,
+    "auc_ci_low": 0.974,
+    "auc_ci_high": 0.981,
+    "accuracy": 0.923,
+    "balanced_accuracy": 0.919,
+    "sensitivity": 0.909,
+    "specificity": 0.93,
+    "precision": 0.876,
+    "npv": 0.949,
+    "f1": 0.892,
+    "macro_f1": 0.916,
+    "mcc": 0.832,
+    "kappa": 0.832
+   }
+  },
+  "densenet121": {
+   "ACRIMA": {
+    "auc": 0.996,
+    "auc_ci_low": 0.994,
+    "auc_ci_high": 0.998,
+    "accuracy": 0.959,
+    "balanced_accuracy": 0.958,
+    "sensitivity": 0.965,
+    "specificity": 0.951,
+    "precision": 0.962,
+    "npv": 0.955,
+    "f1": 0.963,
+    "macro_f1": 0.958,
+    "mcc": 0.916,
+    "kappa": 0.916
+   },
+   "DRISHTI": {
+    "auc": 0.737,
+    "auc_ci_low": 0.625,
+    "auc_ci_high": 0.839,
+    "accuracy": 0.693,
+    "balanced_accuracy": 0.644,
+    "sensitivity": 0.771,
+    "specificity": 0.516,
+    "precision": 0.783,
+    "npv": 0.5,
+    "f1": 0.777,
+    "macro_f1": 0.642,
+    "mcc": 0.285,
+    "kappa": 0.285
+   },
+   "LAG": {
+    "auc": 0.965,
+    "auc_ci_low": 0.96,
+    "auc_ci_high": 0.97,
+    "accuracy": 0.91,
+    "balanced_accuracy": 0.906,
+    "sensitivity": 0.894,
+    "specificity": 0.918,
+    "precision": 0.856,
+    "npv": 0.941,
+    "f1": 0.875,
+    "macro_f1": 0.902,
+    "mcc": 0.805,
+    "kappa": 0.804
+   }
+  },
+  "swin_tiny": {
+   "ACRIMA": {
+    "auc": 0.991,
+    "auc_ci_low": 0.985,
+    "auc_ci_high": 0.995,
+    "accuracy": 0.969,
+    "balanced_accuracy": 0.971,
+    "sensitivity": 0.955,
+    "specificity": 0.987,
+    "precision": 0.99,
+    "npv": 0.944,
+    "f1": 0.972,
+    "macro_f1": 0.968,
+    "mcc": 0.938,
+    "kappa": 0.937
+   },
+   "DRISHTI": {
+    "auc": 0.835,
+    "auc_ci_low": 0.735,
+    "auc_ci_high": 0.928,
+    "accuracy": 0.792,
+    "balanced_accuracy": 0.769,
+    "sensitivity": 0.829,
+    "specificity": 0.71,
+    "precision": 0.866,
+    "npv": 0.647,
+    "f1": 0.847,
+    "macro_f1": 0.762,
+    "mcc": 0.525,
+    "kappa": 0.524
+   },
+   "LAG": {
+    "auc": 0.977,
+    "auc_ci_low": 0.972,
+    "auc_ci_high": 0.981,
+    "accuracy": 0.93,
+    "balanced_accuracy": 0.928,
+    "sensitivity": 0.92,
+    "specificity": 0.935,
+    "precision": 0.885,
+    "npv": 0.955,
+    "f1": 0.902,
+    "macro_f1": 0.924,
+    "mcc": 0.848,
+    "kappa": 0.847
+   }
+  },
+  "resnet50": {
+   "ACRIMA": {
+    "auc": 0.99,
+    "auc_ci_low": 0.985,
+    "auc_ci_high": 0.994,
+    "accuracy": 0.938,
+    "balanced_accuracy": 0.937,
+    "sensitivity": 0.939,
+    "specificity": 0.935,
+    "precision": 0.949,
+    "npv": 0.923,
+    "f1": 0.944,
+    "macro_f1": 0.937,
+    "mcc": 0.873,
+    "kappa": 0.873
+   },
+   "DRISHTI": {
+    "auc": 0.756,
+    "auc_ci_low": 0.642,
+    "auc_ci_high": 0.861,
+    "accuracy": 0.723,
+    "balanced_accuracy": 0.674,
+    "sensitivity": 0.8,
+    "specificity": 0.548,
+    "precision": 0.8,
+    "npv": 0.548,
+    "f1": 0.8,
+    "macro_f1": 0.674,
+    "mcc": 0.348,
+    "kappa": 0.348
+   },
+   "LAG": {
+    "auc": 0.972,
+    "auc_ci_low": 0.968,
+    "auc_ci_high": 0.976,
+    "accuracy": 0.916,
+    "balanced_accuracy": 0.91,
+    "sensitivity": 0.89,
+    "specificity": 0.93,
+    "precision": 0.874,
+    "npv": 0.94,
+    "f1": 0.882,
+    "macro_f1": 0.909,
+    "mcc": 0.817,
+    "kappa": 0.817
+   }
+  },
+  "efficientnet_b0": {
+   "ACRIMA": {
+    "auc": 0.984,
+    "auc_ci_low": 0.975,
+    "auc_ci_high": 0.991,
+    "accuracy": 0.936,
+    "balanced_accuracy": 0.936,
+    "sensitivity": 0.939,
+    "specificity": 0.932,
+    "precision": 0.947,
+    "npv": 0.923,
+    "f1": 0.943,
+    "macro_f1": 0.935,
+    "mcc": 0.871,
+    "kappa": 0.871
+   },
+   "DRISHTI": {
+    "auc": 0.743,
+    "auc_ci_low": 0.623,
+    "auc_ci_high": 0.853,
+    "accuracy": 0.604,
+    "balanced_accuracy": 0.642,
+    "sensitivity": 0.543,
+    "specificity": 0.742,
+    "precision": 0.826,
+    "npv": 0.418,
+    "f1": 0.655,
+    "macro_f1": 0.595,
+    "mcc": 0.264,
+    "kappa": 0.234
+   },
+   "LAG": {
+    "auc": 0.971,
+    "auc_ci_low": 0.966,
+    "auc_ci_high": 0.975,
+    "accuracy": 0.922,
+    "balanced_accuracy": 0.917,
+    "sensitivity": 0.9,
+    "specificity": 0.933,
+    "precision": 0.88,
+    "npv": 0.945,
+    "f1": 0.89,
+    "macro_f1": 0.914,
+    "mcc": 0.829,
+    "kappa": 0.829
+   }
+  },
+  "custom_cnn": {
+   "ACRIMA": {
+    "auc": 0.936,
+    "auc_ci_low": 0.919,
+    "auc_ci_high": 0.953,
+    "accuracy": 0.933,
+    "balanced_accuracy": 0.933,
+    "sensitivity": 0.937,
+    "specificity": 0.929,
+    "precision": 0.944,
+    "npv": 0.92,
+    "f1": 0.94,
+    "macro_f1": 0.932,
+    "mcc": 0.865,
+    "kappa": 0.865
+   },
+   "DRISHTI": {
+    "auc": 0.636,
+    "auc_ci_low": 0.52,
+    "auc_ci_high": 0.749,
+    "accuracy": 0.663,
+    "balanced_accuracy": 0.676,
+    "sensitivity": 0.643,
+    "specificity": 0.71,
+    "precision": 0.833,
+    "npv": 0.468,
+    "f1": 0.726,
+    "macro_f1": 0.645,
+    "mcc": 0.326,
+    "kappa": 0.308
+   },
+   "LAG": {
+    "auc": 0.943,
+    "auc_ci_low": 0.935,
+    "auc_ci_high": 0.95,
+    "accuracy": 0.882,
+    "balanced_accuracy": 0.881,
+    "sensitivity": 0.879,
+    "specificity": 0.883,
+    "precision": 0.804,
+    "npv": 0.931,
+    "f1": 0.84,
+    "macro_f1": 0.873,
+    "mcc": 0.748,
+    "kappa": 0.746
+   }
+  }
+ },
+ "cross": {
+  "custom_cnn": {
+   "ACRIMA": {
+    "auc": 0.765,
+    "auc_ci_low": 0.732,
+    "auc_ci_high": 0.801,
+    "accuracy": 0.699,
+    "balanced_accuracy": 0.703,
+    "sensitivity": 0.674,
+    "specificity": 0.731,
+    "precision": 0.763,
+    "npv": 0.637,
+    "f1": 0.716,
+    "macro_f1": 0.698,
+    "mcc": 0.403,
+    "kappa": 0.399
+   },
+   "DRISHTI": {
+    "auc": 0.841,
+    "auc_ci_low": 0.754,
+    "auc_ci_high": 0.914,
+    "accuracy": 0.703,
+    "balanced_accuracy": 0.516,
+    "sensitivity": 1.0,
+    "specificity": 0.032,
+    "precision": 0.7,
+    "npv": 1.0,
+    "f1": 0.824,
+    "macro_f1": 0.443,
+    "mcc": 0.15,
+    "kappa": 0.044
+   },
+   "LAG": {
+    "auc": 0.775,
+    "auc_ci_low": 0.76,
+    "auc_ci_high": 0.79,
+    "accuracy": 0.74,
+    "balanced_accuracy": 0.687,
+    "sensitivity": 0.51,
+    "specificity": 0.865,
+    "precision": 0.673,
+    "npv": 0.764,
+    "f1": 0.58,
+    "macro_f1": 0.696,
+    "mcc": 0.405,
+    "kappa": 0.397
+   }
+  },
+  "deit_small": {
+   "ACRIMA": {
+    "auc": 0.758,
+    "auc_ci_low": 0.723,
+    "auc_ci_high": 0.79,
+    "accuracy": 0.664,
+    "balanced_accuracy": 0.633,
+    "sensitivity": 0.884,
+    "specificity": 0.382,
+    "precision": 0.647,
+    "npv": 0.72,
+    "f1": 0.747,
+    "macro_f1": 0.623,
+    "mcc": 0.312,
+    "kappa": 0.28
+   },
+   "DRISHTI": {
+    "auc": 0.901,
+    "auc_ci_low": 0.841,
+    "auc_ci_high": 0.956,
+    "accuracy": 0.752,
+    "balanced_accuracy": 0.606,
+    "sensitivity": 0.986,
+    "specificity": 0.226,
+    "precision": 0.742,
+    "npv": 0.875,
+    "f1": 0.847,
+    "macro_f1": 0.603,
+    "mcc": 0.361,
+    "kappa": 0.267
+   },
+   "LAG": {
+    "auc": 0.874,
+    "auc_ci_low": 0.863,
+    "auc_ci_high": 0.886,
+    "accuracy": 0.788,
+    "balanced_accuracy": 0.719,
+    "sensitivity": 0.484,
+    "specificity": 0.954,
+    "precision": 0.851,
+    "npv": 0.772,
+    "f1": 0.617,
+    "macro_f1": 0.735,
+    "mcc": 0.522,
+    "kappa": 0.485
+   }
+  },
+  "swin_tiny": {
+   "ACRIMA": {
+    "auc": 0.731,
+    "auc_ci_low": 0.696,
+    "auc_ci_high": 0.766,
+    "accuracy": 0.655,
+    "balanced_accuracy": 0.63,
+    "sensitivity": 0.833,
+    "specificity": 0.427,
+    "precision": 0.651,
+    "npv": 0.667,
+    "f1": 0.731,
+    "macro_f1": 0.626,
+    "mcc": 0.288,
+    "kappa": 0.271
+   },
+   "DRISHTI": {
+    "auc": 0.879,
+    "auc_ci_low": 0.811,
+    "auc_ci_high": 0.941,
+    "accuracy": 0.743,
+    "balanced_accuracy": 0.599,
+    "sensitivity": 0.971,
+    "specificity": 0.226,
+    "precision": 0.739,
+    "npv": 0.778,
+    "f1": 0.84,
+    "macro_f1": 0.595,
+    "mcc": 0.319,
+    "kappa": 0.246
+   },
+   "LAG": {
+    "auc": 0.875,
+    "auc_ci_low": 0.863,
+    "auc_ci_high": 0.886,
+    "accuracy": 0.763,
+    "balanced_accuracy": 0.677,
+    "sensitivity": 0.385,
+    "specificity": 0.969,
+    "precision": 0.873,
+    "npv": 0.743,
+    "f1": 0.534,
+    "macro_f1": 0.688,
+    "mcc": 0.467,
+    "kappa": 0.406
+   }
+  },
+  "resnet50": {
+   "ACRIMA": {
+    "auc": 0.695,
+    "auc_ci_low": 0.659,
+    "auc_ci_high": 0.731,
+    "accuracy": 0.579,
+    "balanced_accuracy": 0.529,
+    "sensitivity": 0.934,
+    "specificity": 0.123,
+    "precision": 0.577,
+    "npv": 0.594,
+    "f1": 0.714,
+    "macro_f1": 0.459,
+    "mcc": 0.099,
+    "kappa": 0.063
+   },
+   "DRISHTI": {
+    "auc": 0.882,
+    "auc_ci_low": 0.795,
+    "auc_ci_high": 0.956,
+    "accuracy": 0.723,
+    "balanced_accuracy": 0.548,
+    "sensitivity": 1.0,
+    "specificity": 0.097,
+    "precision": 0.714,
+    "npv": 1.0,
+    "f1": 0.833,
+    "macro_f1": 0.505,
+    "mcc": 0.263,
+    "kappa": 0.129
+   },
+   "LAG": {
+    "auc": 0.846,
+    "auc_ci_low": 0.834,
+    "auc_ci_high": 0.858,
+    "accuracy": 0.74,
+    "balanced_accuracy": 0.655,
+    "sensitivity": 0.364,
+    "specificity": 0.945,
+    "precision": 0.784,
+    "npv": 0.732,
+    "f1": 0.497,
+    "macro_f1": 0.661,
+    "mcc": 0.399,
+    "kappa": 0.352
+   }
+  },
+  "deit_small_optuna": {
+   "ACRIMA": {
+    "auc": 0.689,
+    "auc_ci_low": 0.652,
+    "auc_ci_high": 0.726,
+    "accuracy": 0.603,
+    "balanced_accuracy": 0.56,
+    "sensitivity": 0.907,
+    "specificity": 0.214,
+    "precision": 0.596,
+    "npv": 0.641,
+    "f1": 0.719,
+    "macro_f1": 0.52,
+    "mcc": 0.169,
+    "kappa": 0.13
+   },
+   "DRISHTI": {
+    "auc": 0.867,
+    "auc_ci_low": 0.787,
+    "auc_ci_high": 0.937,
+    "accuracy": 0.762,
+    "balanced_accuracy": 0.631,
+    "sensitivity": 0.971,
+    "specificity": 0.29,
+    "precision": 0.756,
+    "npv": 0.818,
+    "f1": 0.85,
+    "macro_f1": 0.639,
+    "mcc": 0.388,
+    "kappa": 0.319
+   },
+   "LAG": {
+    "auc": 0.855,
+    "auc_ci_low": 0.843,
+    "auc_ci_high": 0.868,
+    "accuracy": 0.77,
+    "balanced_accuracy": 0.692,
+    "sensitivity": 0.427,
+    "specificity": 0.956,
+    "precision": 0.841,
+    "npv": 0.754,
+    "f1": 0.567,
+    "macro_f1": 0.705,
+    "mcc": 0.478,
+    "kappa": 0.432
+   }
+  },
+  "densenet121": {
+   "ACRIMA": {
+    "auc": 0.689,
+    "auc_ci_low": 0.652,
+    "auc_ci_high": 0.723,
+    "accuracy": 0.583,
+    "balanced_accuracy": 0.537,
+    "sensitivity": 0.907,
+    "specificity": 0.168,
+    "precision": 0.583,
+    "npv": 0.584,
+    "f1": 0.709,
+    "macro_f1": 0.485,
+    "mcc": 0.112,
+    "kappa": 0.081
+   },
+   "DRISHTI": {
+    "auc": 0.869,
+    "auc_ci_low": 0.791,
+    "auc_ci_high": 0.941,
+    "accuracy": 0.723,
+    "balanced_accuracy": 0.548,
+    "sensitivity": 1.0,
+    "specificity": 0.097,
+    "precision": 0.714,
+    "npv": 1.0,
+    "f1": 0.833,
+    "macro_f1": 0.505,
+    "mcc": 0.263,
+    "kappa": 0.129
+   },
+   "LAG": {
+    "auc": 0.833,
+    "auc_ci_low": 0.821,
+    "auc_ci_high": 0.845,
+    "accuracy": 0.713,
+    "balanced_accuracy": 0.612,
+    "sensitivity": 0.271,
+    "specificity": 0.954,
+    "precision": 0.761,
+    "npv": 0.706,
+    "f1": 0.4,
+    "macro_f1": 0.606,
+    "mcc": 0.324,
+    "kappa": 0.263
+   }
+  },
+  "efficientnet_b0": {
+   "ACRIMA": {
+    "auc": 0.665,
+    "auc_ci_low": 0.625,
+    "auc_ci_high": 0.704,
+    "accuracy": 0.579,
+    "balanced_accuracy": 0.525,
+    "sensitivity": 0.957,
+    "specificity": 0.094,
+    "precision": 0.575,
+    "npv": 0.63,
+    "f1": 0.718,
+    "macro_f1": 0.441,
+    "mcc": 0.102,
+    "kappa": 0.056
+   },
+   "DRISHTI": {
+    "auc": 0.828,
+    "auc_ci_low": 0.719,
+    "auc_ci_high": 0.925,
+    "accuracy": 0.802,
+    "balanced_accuracy": 0.677,
+    "sensitivity": 1.0,
+    "specificity": 0.355,
+    "precision": 0.778,
+    "npv": 1.0,
+    "f1": 0.875,
+    "macro_f1": 0.699,
+    "mcc": 0.525,
+    "kappa": 0.433
+   },
+   "LAG": {
+    "auc": 0.843,
+    "auc_ci_low": 0.829,
+    "auc_ci_high": 0.855,
+    "accuracy": 0.748,
+    "balanced_accuracy": 0.666,
+    "sensitivity": 0.389,
+    "specificity": 0.943,
+    "precision": 0.789,
+    "npv": 0.739,
+    "f1": 0.521,
+    "macro_f1": 0.675,
+    "mcc": 0.419,
+    "kappa": 0.375
+   }
+  },
+  "clip_zeroshot": {
+   "ACRIMA": {
+    "auc": 0.68,
+    "auc_ci_low": 0.641,
+    "auc_ci_high": 0.719,
+    "accuracy": 0.604,
+    "sensitivity": 0.394,
+    "specificity": 0.874,
+    "macro_f1": 0.594,
+    "kappa": 0.25
+   },
+   "DRISHTI": {
+    "auc": 0.67,
+    "auc_ci_low": 0.548,
+    "auc_ci_high": 0.786,
+    "accuracy": 0.663,
+    "sensitivity": 0.8,
+    "specificity": 0.355,
+    "macro_f1": 0.58,
+    "kappa": 0.164
+   },
+   "LAG": {
+    "auc": 0.777,
+    "auc_ci_low": 0.761,
+    "auc_ci_high": 0.791,
+    "accuracy": 0.713,
+    "sensitivity": 0.721,
+    "specificity": 0.708,
+    "macro_f1": 0.7,
+    "kappa": 0.405
+   }
+  }
+ },
+ "gap": {
+  "within": {
+   "custom_cnn": 0.838,
+   "resnet50": 0.906,
+   "densenet121": 0.899,
+   "efficientnet_b0": 0.899,
+   "deit_small": 0.943,
+   "swin_tiny": 0.934
+  },
+  "cross": {
+   "custom_cnn": 0.794,
+   "resnet50": 0.808,
+   "densenet121": 0.797,
+   "efficientnet_b0": 0.779,
+   "deit_small": 0.844,
+   "swin_tiny": 0.828
+  }
+ },
+ "optuna": {
+  "default": [
+   0.758,
+   0.901,
+   0.874
+  ],
+  "tuned": [
+   0.689,
+   0.867,
+   0.855
+  ]
+ },
+ "text": {
+  "set1": "On the same hospital the models do very well: test AUC 0.94\u20131.00 on ACRIMA and LAG. DRISHTI-GS is harder (only ~20 test photos per round): 0.64\u20130.85. DeiT-S has the best test AUC on all three.",
+  "set2": "On a hospital it has never seen, test AUC falls to 0.67\u20130.77 (ACRIMA), 0.83\u20130.90 (DRISHTI-GS) and 0.78\u20130.88 (LAG). The best model differs by hospital: Custom CNN, DeiT-S and Swin-T. CLIP (no training) reaches 0.68 / 0.67 / 0.78.",
+  "gap": [
+   "ACRIMA: AUC drops by 0.17\u20130.32 on a new hospital.",
+   "LAG: AUC drops by 0.10\u20130.17.",
+   "DRISHTI-GS goes up, because training on the large LAG set helps more than its own 70 photos.",
+   "DeiT-S keeps the highest average on new hospitals (AUC 0.84), then Swin-T (0.83)."
+  ],
+  "optuna": "Tuning did not help. Optuna chose settings that looked better on the training hospitals, but on the unseen hospitals the default DeiT-S was better on all three (AUC 0.76 / 0.90 / 0.87 vs 0.69 / 0.87 / 0.86).",
+  "best": "Three different winners. The cut-off still does not transfer: DeiT-S on DRISHTI-GS raises a false alarm for 24 of 31 healthy eyes, and Swin-T on LAG misses 1,053 of 1,711 glaucoma cases.",
+  "xai": "Only Swin-T on LAG passes the check: hiding its hottest pixels lowers its confidence more than hiding random pixels. For Custom CNN and DeiT-S, hiding the hottest pixels does not lower confidence, so their maps do not show what they rely on.",
+  "built": [
+   "A clean, leak-free pipeline for 3 public datasets (5,660 photos).",
+   "Shortcut checks before and after cleaning.",
+   "6 models + CLIP, tested on the same hospital and on unseen hospitals.",
+   "Test results for every model, and the best model for each unseen hospital.",
+   "Grad-CAM heat maps with a faithfulness check."
+  ],
+  "learned": [
+   "Same-hospital scores (AUC up to 0.997) overstate real-world performance.",
+   "On a new hospital AUC drops to about 0.7\u20130.9.",
+   "No single model is best everywhere: the winner changes with the hospital.",
+   "The decision cut-off does not transfer between hospitals.",
+   "Grad-CAM is reliable for some models (Swin-T on LAG) but not others."
+  ],
+  "next": [
+   "Re-pick the cut-off with a few labelled photos from the new hospital.",
+   "Domain adaptation / colour harmonisation.",
+   "Attention-rollout maps for the transformer.",
+   "More and larger external datasets.",
+   "Check with eye doctors before any clinical use."
+  ],
+  "xai_read": [
+   "Red = where the decision depends most.",
+   "Doctors look at the optic disc (centre).",
+   "Swin-T (LAG) looks most at the disc; the other two are more scattered."
+  ]
+ },
+ "rq_status": [
+  [
+   "RQ1",
+   "ANSWERED",
+   "Yes. With patient-level splits and cleaning, same-hospital AUC is 0.94\u20131.00 on ACRIMA and LAG, 0.64\u20130.85 on DRISHTI-GS. Best: DeiT-S / Swin-T."
+  ],
+  [
+   "RQ2",
+   "ANSWERED",
+   "Performance drops on an unseen hospital: AUC falls by up to 0.32 (ACRIMA) and about 0.10\u20130.17 (LAG). Transformers generalise best; CLIP with no training is weakest on DRISHTI-GS and LAG."
+  ],
+  [
+   "RQ3",
+   "PARTLY",
+   "No single model wins everywhere: Custom CNN is best on ACRIMA (AUC 0.77), DeiT-S on DRISHTI-GS (0.90), Swin-T on LAG (0.88). Tuning DeiT-S with Optuna did not help on unseen hospitals."
+  ],
+  [
+   "RQ4",
+   "PARTLY",
+   "Swin-T on LAG puts 40% of its heat on the optic disc and passes the faithfulness check. Custom CNN (23%) and DeiT-S (21%) do not: their maps are scattered and do not show what they rely on."
+  ]
+ ],
+ "val_within": {
+  "swin_tiny": {
+   "LAG": 0.983,
+   "ACRIMA": 1.0,
+   "DRISHTI": 0.963
+  },
+  "densenet121": {
+   "LAG": 0.976,
+   "ACRIMA": 0.997,
+   "DRISHTI": 0.985
+  },
+  "resnet50": {
+   "LAG": 0.98,
+   "ACRIMA": 0.996,
+   "DRISHTI": 0.94
+  },
+  "deit_small": {
+   "LAG": 0.982,
+   "ACRIMA": 0.998,
+   "DRISHTI": 0.915
+  },
+  "efficientnet_b0": {
+   "LAG": 0.974,
+   "ACRIMA": 0.972,
+   "DRISHTI": 0.903
+  },
+  "custom_cnn": {
+   "LAG": 0.958,
+   "ACRIMA": 0.994,
+   "DRISHTI": 0.95
+  }
+ },
+ "ep_within": {
+  "swin_tiny": 9.7,
+  "densenet121": 11.1,
+  "resnet50": 8.5,
+  "deit_small": 8.5,
+  "efficientnet_b0": 11.7,
+  "custom_cnn": 18.6
+ },
+ "val_cross": {
+  "swin_tiny": {
+   "DRISHTI": 0.984,
+   "ACRIMA": 0.98,
+   "LAG": 0.993
+  },
+  "densenet121": {
+   "DRISHTI": 0.978,
+   "ACRIMA": 0.975,
+   "LAG": 0.988
+  },
+  "resnet50": {
+   "DRISHTI": 0.977,
+   "ACRIMA": 0.976,
+   "LAG": 0.986
+  },
+  "deit_small": {
+   "DRISHTI": 0.983,
+   "ACRIMA": 0.979,
+   "LAG": 0.991
+  },
+  "efficientnet_b0": {
+   "DRISHTI": 0.975,
+   "ACRIMA": 0.974,
+   "LAG": 0.976
+  },
+  "custom_cnn": {
+   "DRISHTI": 0.966,
+   "ACRIMA": 0.949,
+   "LAG": 0.955
+  },
+  "deit_small_optuna": {
+   "DRISHTI": 0.982,
+   "ACRIMA": 0.98,
+   "LAG": 0.992
+  },
+  "clip_zeroshot": {
+   "ACRIMA": 0.777,
+   "DRISHTI": 0.743,
+   "LAG": 0.688
+  }
+ },
+ "ep_cross": {
+  "swin_tiny": 16.7,
+  "densenet121": 17.7,
+  "resnet50": 16.8,
+  "deit_small": 20.3,
+  "efficientnet_b0": 18.8,
+  "custom_cnn": 40.7,
+  "deit_small_optuna": 16.5
+ },
+ "optuna_params": {
+  "ACRIMA": {
+   "lr": 2.945e-05,
+   "weight_decay": 0.0007556,
+   "gamma": 1.1,
+   "dropout": 0.318,
+   "aug": 0.361,
+   "best_val": 0.971,
+   "minutes": 58.6
+  },
+  "DRISHTI": {
+   "lr": 0.0001445,
+   "weight_decay": 9.96e-06,
+   "gamma": 1.54,
+   "dropout": 0.296,
+   "aug": 0.333,
+   "best_val": 0.984,
+   "minutes": 69.5
+  },
+  "LAG": {
+   "lr": 3.575e-05,
+   "weight_decay": 0.0567,
+   "gamma": 2.2,
+   "dropout": 0.299,
+   "aug": 0.409,
+   "best_val": 0.985,
+   "minutes": 10.5
+  }
+ },
+ "clip_old": {
+  "ACRIMA": {
+   "auc": 0.638,
+   "auc_ci_low": 0.592,
+   "auc_ci_high": 0.679,
+   "accuracy": 0.569,
+   "balanced_accuracy": 0.602,
+   "sensitivity": 0.336,
+   "specificity": 0.867,
+   "precision": 0.764,
+   "npv": 0.505,
+   "f1": 0.467,
+   "macro_f1": 0.552,
+   "mcc": 0.234,
+   "kappa": 0.188
+  },
+  "DRISHTI": {
+   "auc": 0.535,
+   "auc_ci_low": 0.401,
+   "auc_ci_high": 0.65,
+   "accuracy": 0.515,
+   "balanced_accuracy": 0.542,
+   "sensitivity": 0.471,
+   "specificity": 0.613,
+   "precision": 0.733,
+   "npv": 0.339,
+   "f1": 0.574,
+   "macro_f1": 0.505,
+   "mcc": 0.078,
+   "kappa": 0.069
+  },
+  "LAG": {
+   "auc": 0.74,
+   "auc_ci_low": 0.723,
+   "auc_ci_high": 0.756,
+   "accuracy": 0.634,
+   "balanced_accuracy": 0.664,
+   "sensitivity": 0.767,
+   "specificity": 0.562,
+   "precision": 0.488,
+   "npv": 0.816,
+   "f1": 0.596,
+   "macro_f1": 0.631,
+   "mcc": 0.316,
+   "kappa": 0.291
+  }
+ },
+ "datasets": [
+  {
+   "Dataset": "ACRIMA",
+   "Country": "Spain",
+   "Photos": 705,
+   "Glaucoma": 396,
+   "Normal": 309
+  },
+  {
+   "Dataset": "DRISHTI-GS",
+   "Country": "India",
+   "Photos": 101,
+   "Glaucoma": 70,
+   "Normal": 31
+  },
+  {
+   "Dataset": "LAG",
+   "Country": "China",
+   "Photos": 4854,
+   "Glaucoma": 1711,
+   "Normal": 3143
+  },
+  {
+   "Dataset": "Total",
+   "Country": "\u2013",
+   "Photos": 5660,
+   "Glaucoma": 2177,
+   "Normal": 3483
+  }
+ ],
+ "best_per_target": {
+  "ACRIMA": {
+   "auc": 0.765,
+   "auc_ci_low": 0.732,
+   "auc_ci_high": 0.801,
+   "accuracy": 0.699,
+   "balanced_accuracy": 0.703,
+   "sensitivity": 0.674,
+   "specificity": 0.731,
+   "precision": 0.763,
+   "npv": 0.637,
+   "f1": 0.716,
+   "macro_f1": 0.698,
+   "mcc": 0.403,
+   "kappa": 0.399,
+   "model": "custom_cnn",
+   "tn": 226,
+   "fp": 83,
+   "fn": 129,
+   "tp": 267
+  },
+  "DRISHTI": {
+   "auc": 0.901,
+   "auc_ci_low": 0.841,
+   "auc_ci_high": 0.956,
+   "accuracy": 0.752,
+   "balanced_accuracy": 0.606,
+   "sensitivity": 0.986,
+   "specificity": 0.226,
+   "precision": 0.742,
+   "npv": 0.875,
+   "f1": 0.847,
+   "macro_f1": 0.603,
+   "mcc": 0.361,
+   "kappa": 0.267,
+   "model": "deit_small",
+   "tn": 7,
+   "fp": 24,
+   "fn": 1,
+   "tp": 69
+  },
+  "LAG": {
+   "auc": 0.875,
+   "auc_ci_low": 0.863,
+   "auc_ci_high": 0.886,
+   "accuracy": 0.763,
+   "balanced_accuracy": 0.677,
+   "sensitivity": 0.385,
+   "specificity": 0.969,
+   "precision": 0.873,
+   "npv": 0.743,
+   "f1": 0.534,
+   "macro_f1": 0.688,
+   "mcc": 0.467,
+   "kappa": 0.406,
+   "model": "swin_tiny",
+   "tn": 3047,
+   "fp": 96,
+   "fn": 1053,
+   "tp": 658
+  }
+ },
+ "xai_target": {
+  "ACRIMA": {
+   "disc_share": 0.233,
+   "drop_heat": -0.141,
+   "drop_random": 0.034
+  },
+  "DRISHTI": {
+   "disc_share": 0.209,
+   "drop_heat": -0.008,
+   "drop_random": 0.16
+  },
+  "LAG": {
+   "disc_share": 0.401,
+   "drop_heat": 0.094,
+   "drop_random": -0.346
+  }
+ },
+ "xai_examples": {
+  "ACRIMA": [
+   {
+    "kind": "TP",
+    "file": "ACRIMA_00_TP"
+   },
+   {
+    "kind": "TP",
+    "file": "ACRIMA_01_TP"
+   },
+   {
+    "kind": "TP",
+    "file": "ACRIMA_02_TP"
+   },
+   {
+    "kind": "TP",
+    "file": "ACRIMA_03_TP"
+   },
+   {
+    "kind": "TN",
+    "file": "ACRIMA_04_TN"
+   },
+   {
+    "kind": "TN",
+    "file": "ACRIMA_05_TN"
+   },
+   {
+    "kind": "TN",
+    "file": "ACRIMA_06_TN"
+   },
+   {
+    "kind": "TN",
+    "file": "ACRIMA_07_TN"
+   },
+   {
+    "kind": "FP",
+    "file": "ACRIMA_08_FP"
+   },
+   {
+    "kind": "FP",
+    "file": "ACRIMA_09_FP"
+   },
+   {
+    "kind": "FN",
+    "file": "ACRIMA_10_FN"
+   },
+   {
+    "kind": "FN",
+    "file": "ACRIMA_11_FN"
+   }
+  ],
+  "DRISHTI": [
+   {
+    "kind": "TP",
+    "file": "DRISHTI_00_TP"
+   },
+   {
+    "kind": "TP",
+    "file": "DRISHTI_01_TP"
+   },
+   {
+    "kind": "TP",
+    "file": "DRISHTI_02_TP"
+   },
+   {
+    "kind": "TP",
+    "file": "DRISHTI_03_TP"
+   },
+   {
+    "kind": "TN",
+    "file": "DRISHTI_04_TN"
+   },
+   {
+    "kind": "TN",
+    "file": "DRISHTI_05_TN"
+   },
+   {
+    "kind": "TN",
+    "file": "DRISHTI_06_TN"
+   },
+   {
+    "kind": "TN",
+    "file": "DRISHTI_07_TN"
+   },
+   {
+    "kind": "FP",
+    "file": "DRISHTI_08_FP"
+   },
+   {
+    "kind": "FP",
+    "file": "DRISHTI_09_FP"
+   },
+   {
+    "kind": "FN",
+    "file": "DRISHTI_10_FN"
+   }
+  ],
+  "LAG": [
+   {
+    "kind": "TP",
+    "file": "LAG_00_TP"
+   },
+   {
+    "kind": "TP",
+    "file": "LAG_01_TP"
+   },
+   {
+    "kind": "TP",
+    "file": "LAG_02_TP"
+   },
+   {
+    "kind": "TP",
+    "file": "LAG_03_TP"
+   },
+   {
+    "kind": "TN",
+    "file": "LAG_04_TN"
+   },
+   {
+    "kind": "TN",
+    "file": "LAG_05_TN"
+   },
+   {
+    "kind": "TN",
+    "file": "LAG_06_TN"
+   },
+   {
+    "kind": "TN",
+    "file": "LAG_07_TN"
+   },
+   {
+    "kind": "FP",
+    "file": "LAG_08_FP"
+   },
+   {
+    "kind": "FP",
+    "file": "LAG_09_FP"
+   },
+   {
+    "kind": "FN",
+    "file": "LAG_10_FN"
+   },
+   {
+    "kind": "FN",
+    "file": "LAG_11_FN"
+   }
+  ]
+ },
+ "xai_panels": {
+  "ACRIMA": {
+   "TP": "ACRIMA_00_TP",
+   "TN": "ACRIMA_04_TN",
+   "FN": "ACRIMA_10_FN"
+  },
+  "DRISHTI": {
+   "TP": "DRISHTI_00_TP",
+   "TN": "DRISHTI_04_TN",
+   "FN": "DRISHTI_10_FN"
+  },
+  "LAG": {
+   "TP": "LAG_00_TP",
+   "TN": "LAG_04_TN",
+   "FN": "LAG_10_FN"
+  }
+ }
+}

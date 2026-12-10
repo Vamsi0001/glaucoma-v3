@@ -1,0 +1,12 @@
+[2026-10-28T09:45:59.910Z] ==== Kaggle upload started ====
+[2026-10-28T09:46:00.869Z] Start Acrima.zip (24.0 MB)
+[2026-10-28T09:46:08.446Z] Done  Acrima.zip
+[2026-10-28T09:46:08.450Z] Start dristi.zip (353.2 MB)
+[2026-10-28T09:46:53.433Z] Done  dristi.zip
+[2026-10-28T09:46:53.459Z] Start LAG.zip (314.5 MB)
+[2026-10-28T09:47:33.347Z] Done  LAG.zip
+[2026-10-28T09:47:33.349Z] Start LAG_extra_maps.zip (0.0 MB)
+[2026-10-28T09:47:34.657Z] Done  LAG_extra_maps.zip
+[2026-10-28T09:47:34.659Z] All files sent. Creating the private dataset ...
+[2026-10-28T09:47:43.166Z] create/new -> 200 {"refNullable":"/datasets/vamsidharreddy51/glaucoma-v3-raw","urlNullable":"https://www.kaggle.com/datasets/vamsidharreddy51/glaucoma-v3-raw","statusNullable":"Ok","ref":"/datasets/vamsidharreddy51/glaucoma-v3-raw","hasRef":true,"url":"https://www.kaggle.com/datasets/vamsidharreddy51/glaucoma-v3-raw","hasUrl":true,"status":"Ok","hasStatus":true,"error":"","hasError":false,"invalidTags":[]}
+[2026-10-28T09:47:43.180Z] RESULT: OK  https://www.kaggle.com/datasets/vamsidharreddy51/glaucoma-v3-raw
